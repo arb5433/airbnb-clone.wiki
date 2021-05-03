@@ -23,4 +23,7 @@
 ### `PUT` /api/users/:id/reviews/:id
 ### `DELETE` /api/users/:id/reviews/:id
 
+## Search - Postings
+### `GET` /api/search
+
 
