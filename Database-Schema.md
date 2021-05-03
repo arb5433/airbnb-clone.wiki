@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/74081636/116940998-da92c880-ac3c-11eb-864d-e3f3048ea6ec.png)
+![image](https://user-images.githubusercontent.com/74081636/116943902-72df7c00-ac42-11eb-9254-9681ea58fd6d.png)
 
 # Tables
 
