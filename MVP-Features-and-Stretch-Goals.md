@@ -7,6 +7,7 @@
 * Reviews
 
 # Stretch Goals
+* Sign in with Google/Facebook
 * Messaging
 * User/Host Profiles
 
