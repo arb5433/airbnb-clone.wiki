@@ -16,7 +16,3 @@
 * Allows users to book a posting at a given date
 * Shows ratings and reviews for the posting
 
-## `/user/:id`
-* Shows all of your user information and allows you to edit it
-* Shows all bookings you have scheduled and some compact data associated with it 
-* If looking at a page that is not the session user, will display some basic information and a list of reviews 
