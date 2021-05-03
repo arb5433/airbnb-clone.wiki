@@ -23,6 +23,7 @@ numBathrooms | int | not null
 mainImageUrl | string | 
 description | string | not null
 title | string | not null
+price | number | not null
 
 ## `buildingTypes`
 Column Name | Data Type | Details
